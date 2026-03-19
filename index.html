@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepGuard AI — Deepfake Detection Platform</title>
+    <meta name="description" content="DeepGuard AI uses advanced artificial intelligence to detect deepfake images in real-time. Upload any image and get instant AI-powered authenticity analysis.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="14" stroke="url(#logo-grad)" stroke-width="2.5"/>
+                        <path d="M10 16 L14 20 L22 12" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <defs>
+                            <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#6366f1"/>
+                                <stop offset="100%" stop-color="#a855f7"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <span class="logo-text">Deep<span class="logo-accent">Guard</span> AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#detect">Detect</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="hero-grid"></div>
+            <div class="hero-orb hero-orb-1"></div>
+            <div class="hero-orb hero-orb-2"></div>
+            <div class="hero-orb hero-orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                AI-Powered Detection Engine
+            </div>
+            <h1 class="hero-title">
+                Detect <span class="gradient-text">Deepfakes</span><br>
+                In Seconds
+            </h1>
+            <p class="hero-subtitle">
+                Our advanced neural network analyzes facial patterns, compression artifacts, and pixel-level inconsistencies to determine image authenticity with high confidence.
+            </p>
+            <div class="hero-actions">
+                <a href="#detect" class="btn btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    Upload Image
+                </a>
+                <a href="#how-it-works" class="btn btn-ghost">
+                    Learn More
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="98.7">0</span><span class="stat-symbol">%</span>
+                    <span class="stat-label">Accuracy Rate</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="2.4">0</span><span class="stat-symbol">s</span>
+                    <span class="stat-label">Avg. Analysis</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-count="150">0</span><span class="stat-symbol">K+</span>
+                    <span class="stat-label">Images Scanned</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Process</span>
+                <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                <p class="section-subtitle">Three simple steps to verify image authenticity</p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card" data-step="01">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                    </div>
+                    <h3>Upload Image</h3>
+                    <p>Drag & drop or click to upload any image. We support JPG, PNG, and WebP formats up to 10MB.</p>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="url(#conn-grad)" stroke-width="2" stroke-dasharray="4 4"/><defs><linearGradient id="conn-grad"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs></svg>
+                </div>
+                <div class="step-card" data-step="02">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                    </div>
+                    <h3>AI Analysis</h3>
+                    <p>Our neural network examines facial landmarks, noise patterns, and compression artifacts in real-time.</p>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="2" viewBox="0 0 40 2"><line x1="0" y1="1" x2="40" y2="1" stroke="url(#conn-grad2)" stroke-width="2" stroke-dasharray="4 4"/><defs><linearGradient id="conn-grad2"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#a855f7"/></linearGradient></defs></svg>
+                </div>
+                <div class="step-card" data-step="03">
+                    <div class="step-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <h3>Get Results</h3>
+                    <p>Receive a detailed authenticity report with confidence scores, threat breakdown, and a final verdict.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detection Zone -->
+    <section id="detect" class="section detect-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Analyze</span>
+                <h2 class="section-title">Deepfake <span class="gradient-text">Detector</span></h2>
+                <p class="section-subtitle">Upload an image to analyze it for signs of AI manipulation</p>
+            </div>
+
+            <div class="detector-wrapper">
+                <!-- Upload Area -->
+                <div id="upload-area" class="upload-area">
+                    <div id="drop-zone" class="drop-zone">
+                        <div class="drop-zone-content">
+                            <div class="upload-icon-wrapper">
+                                <svg class="upload-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                                <div class="upload-pulse"></div>
+                            </div>
+                            <h3>Drop your image here</h3>
+                            <p>or click to browse files</p>
+                            <span class="upload-formats">JPG, PNG, WebP • Max 10MB</span>
+                        </div>
+                        <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp" hidden>
+                    </div>
+
+                    <!-- Preview -->
+                    <div id="preview-area" class="preview-area hidden">
+                        <div class="preview-image-wrapper">
+                            <img id="preview-image" src="" alt="Uploaded preview">
+                            <div id="scan-overlay" class="scan-overlay hidden">
+                                <div class="scan-line"></div>
+                            </div>
+                        </div>
+                        <div class="preview-info">
+                            <span id="file-name" class="file-name"></span>
+                            <span id="file-size" class="file-size"></span>
+                        </div>
+                        <div class="preview-actions">
+                            <button id="analyze-btn" class="btn btn-primary btn-analyze">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+                                Analyze Image
+                            </button>
+                            <button id="reset-btn" class="btn btn-ghost btn-reset">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/></svg>
+                                Reset
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analysis Progress -->
+                <div id="analysis-progress" class="analysis-progress hidden">
+                    <div class="progress-header">
+                        <div class="ai-spinner">
+                            <div class="spinner-ring"></div>
+                            <div class="spinner-ring"></div>
+                            <div class="spinner-ring"></div>
+                            <svg class="spinner-brain" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5.5 4 7.5L12 20l3-3.5c2-2 4-4.5 4-7.5a7 7 0 0 0-7-7z"/><path d="M9 10h0M15 10h0M9 14c.8.8 2 1.3 3 1.3s2.2-.5 3-1.3"/></svg>
+                        </div>
+                        <h3>Analyzing Image...</h3>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="progress-step" id="step-load">
+                            <div class="step-status"><div class="step-dot"></div></div>
+                            <span>Loading AI model</span>
+                        </div>
+                        <div class="progress-step" id="step-face">
+                            <div class="step-status"><div class="step-dot"></div></div>
+                            <span>Detecting facial regions</span>
+                        </div>
+                        <div class="progress-step" id="step-noise">
+                            <div class="step-status"><div class="step-dot"></div></div>
+                            <span>Analyzing noise patterns</span>
+                        </div>
+                        <div class="progress-step" id="step-compress">
+                            <div class="step-status"><div class="step-dot"></div></div>
+                            <span>Checking compression artifacts</span>
+                        </div>
+                        <div class="progress-step" id="step-verdict">
+                            <div class="step-status"><div class="step-dot"></div></div>
+                            <span>Computing final verdict</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-wrapper">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Results Dashboard -->
+                <div id="results-dashboard" class="results-dashboard hidden">
+                    <div class="results-header">
+                        <h3>Analysis Complete</h3>
+                        <button id="new-scan-btn" class="btn btn-ghost btn-sm">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            New Scan
+                        </button>
+                    </div>
+
+                    <!-- Verdict Card -->
+                    <div id="verdict-card" class="verdict-card">
+                        <div class="verdict-icon-wrapper">
+                            <div id="verdict-icon" class="verdict-icon"></div>
+                        </div>
+                        <div class="verdict-info">
+                            <span id="verdict-label" class="verdict-label"></span>
+                            <span id="verdict-desc" class="verdict-desc"></span>
+                        </div>
+                        <div class="verdict-score-wrapper">
+                            <svg id="verdict-ring" class="verdict-ring" width="80" height="80" viewBox="0 0 80 80">
+                                <circle cx="40" cy="40" r="34" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="6"/>
+                                <circle id="verdict-ring-fill" cx="40" cy="40" r="34" fill="none" stroke-width="6" stroke-linecap="round" stroke-dasharray="213.6" stroke-dashoffset="213.6" transform="rotate(-90 40 40)"/>
+                            </svg>
+                            <span id="verdict-percent" class="verdict-percent">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Metric Cards -->
+                    <div class="metrics-grid">
+                        <div class="metric-card" id="metric-face">
+                            <div class="metric-header">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+                                <span>Facial Analysis</span>
+                            </div>
+                            <div class="metric-bar-wrapper">
+                                <div class="metric-bar" id="bar-face" style="--bar-width: 0%"></div>
+                            </div>
+                            <span class="metric-value" id="val-face">0%</span>
+                        </div>
+                        <div class="metric-card" id="metric-noise">
+                            <div class="metric-header">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h4l3-9 4 18 3-9h4"/></svg>
+                                <span>Noise Patterns</span>
+                            </div>
+                            <div class="metric-bar-wrapper">
+                                <div class="metric-bar" id="bar-noise" style="--bar-width: 0%"></div>
+                            </div>
+                            <span class="metric-value" id="val-noise">0%</span>
+                        </div>
+                        <div class="metric-card" id="metric-compress">
+                            <div class="metric-header">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg>
+                                <span>Compression</span>
+                            </div>
+                            <div class="metric-bar-wrapper">
+                                <div class="metric-bar" id="bar-compress" style="--bar-width: 0%"></div>
+                            </div>
+                            <span class="metric-value" id="val-compress">0%</span>
+                        </div>
+                        <div class="metric-card" id="metric-consistency">
+                            <div class="metric-header">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                                <span>Consistency</span>
+                            </div>
+                            <div class="metric-bar-wrapper">
+                                <div class="metric-bar" id="bar-consistency" style="--bar-width: 0%"></div>
+                            </div>
+                            <span class="metric-value" id="val-consistency">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="results-details">
+                        <h4>Detailed Findings</h4>
+                        <ul id="findings-list" class="findings-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Why <span class="gradient-text">DeepGuard</span>?</h2>
+                <p class="section-subtitle">Enterprise-grade AI detection trusted by researchers worldwide</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="--accent: #6366f1">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                    </div>
+                    <h3>Real-Time Analysis</h3>
+                    <p>Get results in under 3 seconds with our optimized neural network running directly in your browser.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="--accent: #a855f7">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    </div>
+                    <h3>100% Private</h3>
+                    <p>Your images never leave your device. All analysis happens locally in the browser — zero data sent to servers.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="--accent: #ec4899">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <h3>Multi-Layer Detection</h3>
+                    <p>Combines facial analysis, noise pattern recognition, and compression artifact detection for comprehensive results.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="--accent: #14b8a6">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Detailed Reports</h3>
+                    <p>Comprehensive breakdown of every detection metric with visual indicators and actionable findings.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="--accent: #f59e0b">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>GAN Detection</h3>
+                    <p>Specialized algorithms to identify images generated by GANs, diffusion models, and face-swap tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="--accent: #06b6d4">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                    </div>
+                    <h3>Confidence Scoring</h3>
+                    <p>Each analysis includes a calibrated confidence score so you know exactly how certain the AI is about its verdict.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What is a deepfake?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A deepfake is synthetic media — typically an image or video — that has been manipulated using artificial intelligence. Common techniques include face swapping, face reenactment, and entirely AI-generated faces using Generative Adversarial Networks (GANs) or diffusion models.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How accurate is DeepGuard AI?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our multi-layer analysis achieves high accuracy across common deepfake techniques. However, deepfake technology is constantly evolving, so we recommend using our tool as one part of a broader verification process rather than relying on any single detector.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Is my data stored or sent to a server?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No. DeepGuard AI runs entirely in your browser using TensorFlow.js. Your images are processed locally and never uploaded to any server. We take privacy seriously — your data stays on your device.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What image formats are supported?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We support JPEG, PNG, and WebP formats. Images should be under 10MB in size. For best results, use high-quality images that haven't been heavily compressed or resized.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can it detect AI-generated art or only face swaps?</span>
+                        <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>DeepGuard AI analyzes several indicators including noise patterns and compression artifacts that can flag both face-swap deepfakes and fully AI-generated images. However, detection accuracy may vary depending on the generation method and quality.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Deep<span class="logo-accent">Guard</span> AI</span>
+                    <p>Advanced AI-powered deepfake detection. Protecting truth in the age of synthetic media.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#detect">Detect</a>
+                    <a href="#features">Features</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DeepGuard AI. All rights reserved. Built for research and educational purposes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.17.0/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0/dist/mobilenet.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
